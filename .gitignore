@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+
+# Local state / generated data
+evtstudio_settings.json
+_research/out/
+_research/__pycache__/
+*.log
+*.tmp
+*.wav
+*.at3
+*.png
+*.jpg
+!docs/*.png
+*.BIN
+*.bin
+*.iso
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
