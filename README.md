@@ -1,5 +1,8 @@
 # EVTStudio — 魔禁 PSP EVT 事件演出预览 / 编辑器
 
+[![CI](https://github.com/ArmorXzz/EVTStudio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ArmorXzz/EVTStudio/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 逆向分析 `EVT.BIN` 事件脚本，把演出**时间轴**画出来并按时间播放：语音 / SE / BGM 能播放的都播放，
 **2D 特效按 480×272 画布实时合成预览**（贴图 / UV / 位置 / 缩放 / 旋转 / 颜色 / 层级 + 全屏 fade），
 粒子特效、相机 / PWM / 宿主回调逐条列出；支持缩放/拖动时间线、音频类型分轨（同类智能分轨）+ 按类型静音、试听宿主 BGM、
