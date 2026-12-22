@@ -49,6 +49,16 @@ APP_DIR = os.path.dirname(os.path.abspath(__file__))
 if APP_DIR not in sys.path:
     sys.path.insert(0, APP_DIR)
 
+# Make CLI text output (e.g. --help) safe on consoles / pipes that default to a
+# legacy code page (Windows cp1252 / cp936, CI pipes): print UTF-8 with
+# replacement instead of crashing with UnicodeEncodeError.
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        if _stream is not None and hasattr(_stream, "reconfigure"):
+            _stream.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
+
 from evt_format import EvtContainer, EvtProgram  # noqa: E402
 from evt_timeline import (  # noqa: E402
     OP_NAMES, UNITS_PER_SEC, auto_end_units, events_active, extract_events,
